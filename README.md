@@ -15,13 +15,19 @@
 ### 👋 About me
 I'm an engineer who loves understanding how things work end to end — from the network cable to the app on the screen. **Hussain Lab** is my home lab and workshop: a self-hosted environment where I design, run and document real services, and build software for my family and community.
 
+<div dir="rtl">
+
+مهندس أحب أن أفهم كيف يعمل كل شيء من البداية إلى النهاية، من كابل الشبكة إلى التطبيق على الشاشة. «مختبر حسين» هو مختبري المنزلي وورشتي: بيئة مستضافة ذاتيًا أصمّم فيها خدمات حقيقية وأشغّلها وأوثّقها، وأبني برمجيات لعائلتي ومجتمعي. ومن أبرز أعمالي «القرآن الكريم المباشر»، صدقة جارية.
+
+</div>
+
 ### 🧭 What I do
 - 🖥️ **Infrastructure** — virtualisation, containers, reverse proxies, VPN, DNS and storage, built to recover on its own after a power cut.
 - ⚙️ **Automation & reliability** — watchdogs, health checks, backups and rollback points, all documented.
 - 🌐 **Applications** — fast, offline-capable, Arabic-first web and Android TV apps.
 
 ### 🚀 Featured project
-**[Quran Live · القرآن الكريم المباشر](https://quran.hussainlab.cc)** — a Quran reader that follows recitation by voice entirely on the device, turns pages automatically, and drives an Android TV display in real time. *Sadaqah Jariyah.*
+**[Quran Live](https://quran.hussainlab.cc)** — a Quran reader that follows recitation by voice entirely on the device, turns pages automatically, and drives an Android TV display in real time. *Sadaqah Jariyah.*
 `Node.js` · `WebSockets` · `ONNX Runtime Web` · `PWA` · `Docker` · `Android WebView`
 
 ### 🗂️ In the lab
