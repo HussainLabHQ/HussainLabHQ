@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🧪 Hussain Lab
+<img src="assets/banner.png" alt="Hussain Lab" width="100%">
 
 ### Hussain Abdulhadi · Engineer
 
@@ -27,7 +27,7 @@ I'm an engineer who loves understanding how things work end to end — from the 
 ### 🗂️ In the lab
 | Area | |
 |---|---|
-| Applications | Quran Live (web + Android TV) |
+| Applications | [Quran Live](https://github.com/HussainLabHQ/quran-live) (web + Android TV) |
 | Infrastructure | Proxmox host · Docker host · reverse proxy · VPN · DNS |
 | Reliability | Power-cut recovery · storage recovery · watchdogs |
 | Media & services | Media server · dashboards · file sharing |
