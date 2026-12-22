@@ -34,6 +34,9 @@ I'm an engineer from Bahrain who loves understanding how things work end to end 
 **[Quran Live](https://quran.hussainlab.cc)** — a Quran reader that follows recitation by voice entirely on the device, turns pages automatically, and drives an Android TV display in real time. *Sadaqah Jariyah.*
 `Node.js` · `WebSockets` · `ONNX Runtime Web` · `PWA` · `Docker` · `Android WebView`
 
+**[Control Center](https://github.com/HussainLabHQ/control-center)** — the private portal of the home lab: 24 services in one place, with live server health, media storage, Docker status, downloads, network graphs and who is watching.
+`Python` · `nginx` · `systemd` · `Docker`
+
 ### 🗂️ In the lab
 | Area | Projects |
 |---|---|
