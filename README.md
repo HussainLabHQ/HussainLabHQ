@@ -1,34 +1,43 @@
 <div align="center">
 
-# Hussain Abdulhadi
+# 🧪 Hussain Lab
 
-**Systems & Software Engineer** — self-hosted infrastructure, automation and web applications
+### Hussain Abdulhadi · Engineer
 
-`Proxmox` · `Docker` · `Linux` · `Networking` · `Node.js` · `JavaScript` · `Android`
+**Building, breaking and fixing systems — infrastructure by day, PC gaming by night.**
+
+`Proxmox` · `Docker` · `Linux` · `Networking` · `Node.js` · `Android` · `PC Gaming`
 
 </div>
 
 ---
 
-### 🧭 What I build
-- **Resilient self-hosted infrastructure** — virtualisation, containers, reverse proxies, VPN, DNS, storage and power-cut recovery that runs without a workstation.
-- **Automation and monitoring** — watchdogs, health checks and recovery jobs, documented and reproducible.
-- **Web and TV applications** — fast, offline-capable, Arabic-first interfaces.
+### 👋 About me
+I'm an engineer who loves understanding how things work end to end — from the network cable to the app on the screen. **Hussain Lab** is my home lab and workshop: a self-hosted environment where I design, run and document real services, and build software for my family and community.
+
+### 🧭 What I do
+- 🖥️ **Infrastructure** — virtualisation, containers, reverse proxies, VPN, DNS and storage, built to recover on its own after a power cut.
+- ⚙️ **Automation & reliability** — watchdogs, health checks, backups and rollback points, all documented.
+- 🌐 **Applications** — fast, offline-capable, Arabic-first web and Android TV apps.
 
 ### 🚀 Featured project
-**[Quran Live · القرآن الكريم المباشر](https://quran.hussainlab.cc)** — a Quran reader that follows recitation by voice entirely on-device (ONNX Runtime Web), turns pages automatically, and drives an Android TV display over WebSockets. Node.js server, PWA, Docker, Android WebView.
+**[Quran Live · القرآن الكريم المباشر](https://quran.hussainlab.cc)** — a Quran reader that follows recitation by voice entirely on the device, turns pages automatically, and drives an Android TV display in real time. *Sadaqah Jariyah.*
+`Node.js` · `WebSockets` · `ONNX Runtime Web` · `PWA` · `Docker` · `Android WebView`
 
-### 🗂️ Projects
-| Area | Projects |
+### 🗂️ In the lab
+| Area | |
 |---|---|
 | Applications | Quran Live (web + Android TV) |
-| Infrastructure | Proxmox host, Docker host, reverse proxy, VPN, DNS |
-| Reliability | Power-cut recovery, storage recovery, watchdogs |
-| Media & services | Media server, dashboards, file sharing |
+| Infrastructure | Proxmox host · Docker host · reverse proxy · VPN · DNS |
+| Reliability | Power-cut recovery · storage recovery · watchdogs |
+| Media & services | Media server · dashboards · file sharing |
 
-*More repositories are being documented and published.*
+*More projects are being documented and published.*
 
-### 🛠️ Stack
-**Infra:** Proxmox VE · Docker / Compose · Nginx Proxy Manager · WireGuard · Cloudflare DNS · Linux (Debian)
+### 🎮 Off the clock
+A lifelong **PC gamer** and hardware enthusiast — building, tuning and squeezing every frame out of my rig. The same curiosity that drives the lab drives the gaming.
+
+### 🛠️ Toolbox
+**Infra:** Proxmox VE · Docker / Compose · Nginx Proxy Manager · WireGuard · Cloudflare · Debian Linux
 **Code:** JavaScript / Node.js · HTML / CSS · Java (Android) · PowerShell · Bash
-**Practices:** least privilege · read-only containers · backups and rollback points · documentation first
+**Principles:** least privilege · read-only containers · backups before changes · documentation first
